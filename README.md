@@ -1,5 +1,8 @@
 # Healing Humans – Automation Workflows
 
+![Version](https://img.shields.io/badge/version-0.1.0-blue.svg)
+![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
+
 Production-grade AI automation pipelines for webinar knowledge management and sales call analysis.
 
 ## Stack
